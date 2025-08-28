@@ -1,0 +1,138 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8159510460079363037
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.43
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.192
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.2360873
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_Name
+      value: Fairy Character Rigged and Animated with Green Hair and Wings for Games
+        and VR_preview_4c2b88c9-f753-458e-aa21-45a1ee7fabde_unity_anim_Happy_Idle
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3965658833830417205}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9104854592796436199}
+  m_SourcePrefab: {fileID: 100100000, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+--- !u!1 &9078428202318196364 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 0f38309ecc272a1479e4efacd71fe2c3, type: 3}
+  m_PrefabInstance: {fileID: 8159510460079363037}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &3965658833830417205
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9078428202318196364}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &9104854592796436199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9078428202318196364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cd5519a29c1ea84393590e58f6a1d8f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  waypoints: []
+  useStartWaypoint: 1
+  startWaypointOffset: {x: 0, y: 0, z: 2}
+  currentMoveSpeed: 2
+  currentPreAudioWait: 2
+  currentPostAudioWait: 1
+  maxDistanceFromUser: 3
+  resumeDistance: 2
+  waitForUserSound: {fileID: 0}
+  warningCooldown: 5
+  debugWarnings: 1
+  usePathWaypoints: 1
+  soundCooldownTime: 3
+  maxConsecutiveSounds: 3
+  longPauseDuration: 10
+  debugSoundTiming: 1
+  showMovementInfo: 1
+  showDistanceInfo: 0
